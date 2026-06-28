@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>For My Bubu ❤️</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<div class="card" id="page1">
+<h1>❤️ A Little Surprise ❤️</h1>
+<p>Made especially for my beautiful Bubu.</p>
+<button onclick="show('page2')">Open My Surprise ❤️</button>
+</div>
+
+<div class="card hidden" id="page2">
+<h2>What are the nicknames of my beautiful girlfriend?</h2>
+<label><input type="radio" name="n">Bubu Raani</label><br>
+<label><input type="radio" name="n">Chunmuniya</label><br>
+<label><input type="radio" name="n">Raani Beti</label><br>
+<label><input type="radio" name="n">Gudiya</label><br>
+<label><input type="radio" id="ok" name="n">All of these ❤️</label><br><br>
+<button onclick="checkNick()">Continue</button>
+</div>
+
+<div class="card hidden" id="page3">
+<h2>I am really sorry babes... 🥺</h2>
+<p>Could you please forgive me?</p>
+<button onclick="showLetter()">❤️ Yes, why not</button>
+<button id="noBtn">🙄 No, never</button>
+</div>
+
+<div class="card hidden" id="page4">
+<h2>💌</h2>
+<pre id="letter"></pre>
+<button id="nextBtn" class="hidden" onclick="show('page5')">Next ❤️</button>
+</div>
+
+<div class="card hidden" id="page5">
+<h2>I Love You ❤️</h2>
+<img src="images/us.jpg" style="max-width:300px;border-radius:16px"><br>
+<p>I love you so so much sona hmar, please maaf k di ye babu, please baccha hmar, hum bahut pyar krte hai jaan aapse, bahut jda beta ❤️</p>
+<button onclick="finish()">One Last Click ❤️</button>
+</div>
+
+<div class="card hidden" id="page6">
+<h1>I Love You Infinity ♾️❤️</h1>
+<p>You'll always be my Mumma ❤️<br>Mere se badi...<br>Dimag mein bhi...<br>Aur har cheez mein...<br>(Bas height wali baat accept nahi hai 😂)</p>
+<button onclick="location.reload()">Replay ❤️</button>
+</div>
+
+<script src="script.js"></script>
+</body></html>

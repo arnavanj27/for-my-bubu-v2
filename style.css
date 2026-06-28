@@ -1,0 +1,5 @@
+body{margin:0;font-family:Arial;background:linear-gradient(135deg,#ff9ecf,#ffd6e5,#fff0f6);display:flex;justify-content:center;align-items:center;height:100vh}
+.card{background:#ffffffdd;padding:30px;border-radius:20px;max-width:700px;text-align:center;box-shadow:0 10px 30px rgba(0,0,0,.2)}
+button{padding:12px 24px;border:none;border-radius:30px;background:#ff2e7a;color:#fff;cursor:pointer;margin:10px}
+.hidden{display:none}
+pre{white-space:pre-wrap;text-align:left;font-family:inherit}
